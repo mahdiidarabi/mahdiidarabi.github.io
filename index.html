@@ -248,7 +248,7 @@ p { margin: 0; }
       <p class="lede">I build systems that hold and move value: exchange wallet infrastructure, MPC/TSS custody, a Bitcoin to EVM bridge, and the cryptography underneath them. Security runs through all of it, from audit remediation and exploit reproduction to threshold key recovery. Now I also build benchmarks that test AI coding agents on real blockchain bugs.</p>
       <div class="figures">
         <div class="fig px"><b>$150M+</b><span>user assets secured by the exchange wallet system I maintained, across 20+ chains</span></div>
-        <div class="fig px"><b>$350M+</b><span>bridged through TeleSwap, the Bitcoin to EVM bridge I helped found, zero critical incidents</span></div>
+        <div class="fig px"><b>$500M+</b><span>bridged through TeleSwap, the Bitcoin to EVM bridge I helped found, zero critical incidents</span></div>
       </div>
       <div class="cols">
         <div class="box px">
@@ -286,14 +286,13 @@ p { margin: 0; }
           <div class="job-head"><h3>AI Research Engineer <span>· Turing</span></h3><span class="date">09/2026 – now</span></div>
           <p class="org">AI research and training company · <a href="https://www.turing.com" target="_blank" rel="noopener">turing.com</a></p>
           <ul>
-            <li>Built f2pgen, an LLM evaluation benchmark where coding agents write fail-to-pass tests for real GitHub PRs, judged by a deterministic verifier in Docker sandboxes. 5,000+ agent trials across 6 models.</li>
-            <li>Designed adversarial Terminal-Bench tasks from real bugs in production blockchain code (Lightning node in Go, Vyper compiler) with hidden end-to-end verifiers. Three tasks were model breakers in all 12 valid runs by frontier coding agents (Claude, GPT, Gemini, at max reasoning).</li>
-            <li>Built security-engineering tasks on Circom ZK circuits, tss-lib threshold-ECDSA wallet recovery and the Cosmos SDK.</li>
+            <li>Engineered an agentic AI pipeline that analyses real blockchain, smart contract and wallet exploits, patches the vulnerability, and creates LLM evaluation verifiers and security benchmark tasks that run on Harbor.</li>
+            <li>Built an LLM evaluation benchmark where OpenHands agents write fail-to-pass tests for real PRs (SWE-bench Verified). Ran 10,000+ agent trials across 6 LLMs and reached 96% coverage with small LLMs (vs 83% for developers' own tests).</li>
           </ul>
         </div></div>
         <div class="job"><div class="rail"></div><div class="job-body">
-          <div class="job-head"><h3>Senior Blockchain Engineer, Security <span>· CoinTR</span></h3><span class="date">09/2024 – 08/2026</span></div>
-          <p class="org">Cryptocurrency exchange, 2M+ users · <a href="https://www.cointr.com" target="_blank" rel="noopener">cointr.com</a></p>
+          <div class="job-head"><h3>Senior Blockchain Engineer, Security <span>· Tabdeal</span></h3><span class="date">09/2024 – 08/2026</span></div>
+          <p class="org">Major cryptocurrency exchange, 7M+ users</p>
           <ul>
             <li>Refactored and maintained the production wallet system (Python/Django), securing $150M+ in user assets across 20+ networks (ECDSA and EdDSA).</li>
             <li>Developed a TSS/MPC wallet in Go on binance/tss-lib with a custom distributed key-recovery module and a T-of-N recovery quorum under a zero-trust model.</li>
@@ -304,7 +303,7 @@ p { margin: 0; }
           <div class="job-head"><h3>Founding Engineer, Blockchain <span>· TeleSwap (TeleportDAO)</span></h3><span class="date">05/2022 – 09/2024</span></div>
           <p class="org">Bitcoin to EVM bridge · <a href="https://teleswap.xyz" target="_blank" rel="noopener">teleswap.xyz</a></p>
           <ul>
-            <li>Designed the bridge trust model: a Bitcoin light client on EVM (SPV proofs, difficulty retarget) plus validator collateral and slashing. $350M+ processed, zero critical incidents.</li>
+            <li>Designed the bridge trust model: a Bitcoin light client on EVM (SPV proofs, difficulty retarget) plus validator collateral and slashing. $500M+ processed, zero critical incidents.</li>
             <li>Wrote upgradeable Solidity contracts for minting, redemption and access control with 92% test coverage, and wrote the remediations for external audit findings.</li>
             <li>Expanded the bridge to 5 EVM networks with LayerZero and implemented the BLS12-381 aggregation library used in production.</li>
           </ul>
@@ -374,6 +373,12 @@ p { margin: 0; }
           <p>My fork of binance/tss-lib that adds a distributed key-recovery module, so a T-of-N quorum can recover keys for threshold ECDSA and EdDSA wallets.</p>
           <a class="repo" href="https://github.com/mahdiidarabi/tss-lib" target="_blank" rel="noopener">mahdiidarabi/tss-lib ↗</a>
           <div class="tags"><span class="tag">MPC/TSS</span><span class="tag">Go</span></div>
+        </article>
+        <article class="proj px" data-cat="contracts">
+          <h3>Tenor: lending protocol on Hedera</h3>
+          <p>Collateralised lending for tokenised bonds on Hedera. Lenders sign EIP-712 quotes, a loan opens in one atomic transaction, and its maturity close is scheduled on-chain. Built with a team at ETHGlobal ETHOnline 2026.</p>
+          <a class="repo" href="https://github.com/TenorProject/TenorCore" target="_blank" rel="noopener">TenorProject/TenorCore ↗</a>
+          <div class="tags"><span class="tag">Solidity</span><span class="tag">Foundry</span><span class="tag">Hedera</span></div>
         </article>
         <article class="proj px" data-cat="contracts">
           <h3>NFT factory and marketplace</h3>
